@@ -17,4 +17,4 @@
 
 N: <MagicType>
 E: <magictypeinfo@gmail.com>
-W: <http://magictype.in/>
+W: <https://magictype.in/>
