@@ -6,3 +6,8 @@
 *(Autosaved).glyphs
 
 venv
+
+# gftools builder temporary files
+sources/build.ninja
+sources/.ninja_log
+sources/instance_ufos/

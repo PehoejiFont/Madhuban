@@ -9,7 +9,20 @@ Scripts: Devanagari & Latin | Classification: Mono-linear Sans serif | Designed 
 
 
 ## The Type Family
-The font family has a variable weight, with 5 predefined weights; light, regular, medium, semibold, and bold. It features over 1200 precisely crafted glyphs, with standard and discretionary ligatures, Akhand and linear conjuncts for Devanagari, mathematical features, currency symbols, ordinals, fractions, accents, lining figures, tabular figures, alternative glyphs, and other OpenType features. Currently, the type family has extensive language support for over 360 languages based on Devanagari and Latin. 
+The font family has a variable weight, with 5 predefined weights; light, regular, medium, semibold, and bold. It features over 1200 precisely crafted glyphs, with standard and discretionary ligatures, Akhand and linear conjuncts for Devanagari, mathematical features, currency symbols, ordinals, fractions, accents, lining figures, tabular figures, alternative glyphs, and other OpenType features. Currently, the type family has extensive language support for over 430 languages based on Devanagari and Latin. 
+
+## Building
+The fonts are built from the Glyphs source with [gftools builder](https://github.com/googlefonts/gftools/tree/main/docs/gftools-builder):
+
+```
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+cd sources
+gftools builder config.yaml
+```
+
+The fonts are written to `fonts/` (`otf`, `ttf`, `variable`, `webfonts`).
 
 ## Licence
 Madhuban is licensed under the [SIL Open Font License v1.1](https://openfontlicense.org). To view the copyright and specific terms and conditions please refer to [OFL.txt](https://github.com/magictype/madhuban/blob/main/OFL.txt)
